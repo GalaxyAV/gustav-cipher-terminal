@@ -1,6 +1,6 @@
 ==================================================
               GUSTAV CIPHER TERMINAL
-                    Version 2.0
+                    Version 1.0
 ==================================================
 
 Created by: GalaxyAV
@@ -83,7 +83,7 @@ Application:
 GUSTAV Cipher Terminal
 
 Version:
-2.0
+1.0
 
 Release:
 2026
